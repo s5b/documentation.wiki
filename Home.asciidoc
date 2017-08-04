@@ -1,0 +1,47 @@
+= Wiki Markup Experimentation
+Barry McKenzie <baz@example.com>
+
+Welcome to the *documentation* wiki!
+
+This is a page (and wiki) that is experimenting with the http://asciidoctor.org/docs/asciidoc-syntax-quick-reference/[Asciidoc] markup format.
+
+== Experiments to Follow
+
+This is ^super^script. 
+
+'''
+
+Using a single spec at the beginning of the line will do what?
+ This line is indented by "`one space`" but is directly below the line above.
+
+Another paragraph.
+
+ This is a new paragraph that is indented by one space.
+
+The conventions for writing lists is what you'd expect from using other forms of the wiki documentation:
+
+* This list is prefixed by:
+* Asterisks for each of the points
+** A double asterisk is inserted before this line.
+
+A basic ordered list can be done with preceding `full-stop` characters:
+
+. One
+. Two
+. Three 
+
+And checked lists can be created too:
+
+* [*] checked
+* [x] also checked
+*     normal list item
+* [ ] unchecked item?
+*     another normal list item.
+
+== Terms
+
+Now let's define some terms to be used.
+
+first term:: Can be on the same line.
+second term::
+Or, conversely, can be on the subsequent lines provided that there is no blank lines between the term and the description.
