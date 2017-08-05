@@ -9,7 +9,11 @@ This is a page (and wiki) that is experimenting with the http://asciidoctor.org/
 
 This is ^super^script. 
 
+Followed by an ruled line.
+
 '''
+
+If you don't want the processor to fiddle with your URL then include it in brackets like so +++https://www.example.com+++.
 
 Using a single spec at the beginning of the line will do what?
  This line is indented by "`one space`" but is directly below the line above.
