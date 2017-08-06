@@ -11,7 +11,7 @@ I have created markup experiments on this page which show the versatility of pre
 
 === Linking to other pages
 
-This is a link to another page in the wiki.
+This is a link:Alternative-page[reference] to another page in the wiki.
 
 This is ^super^script. 
 
