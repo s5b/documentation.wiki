@@ -7,7 +7,11 @@ This is a page (and wiki) that is experimenting with the http://asciidoctor.org/
 
 == Experiments to Follow
 
-A number of markup experiments has been created on this page which show the versatility of the presentation that is available.
+I have created markup experiments on this page which show the versatility of presentation that is available.
+
+=== Linking to other pages
+
+This is a link to another page in the wiki.
 
 This is ^super^script. 
 
