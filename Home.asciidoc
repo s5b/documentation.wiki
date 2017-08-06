@@ -1,6 +1,7 @@
 = Wiki Markup Experimentation
 Barry McKenzie <baz@example.com>
 
+
 Welcome to the *documentation* wiki!
 
 This is a page (and wiki) that is experimenting with the http://asciidoctor.org/docs/asciidoc-syntax-quick-reference/[Asciidoc] markup format.
@@ -17,7 +18,7 @@ The essence of the asciidoc markup is to place the literal word `link` followed 
 
 This is ^super^script. 
 
-Followed by an ruled line.
+Followed by a ruled line.
 
 '''
 
@@ -57,3 +58,71 @@ Now let's define some terms to be used.
 first term:: Can be on the same line.
 second term::
 Or, conversely, can be on the subsequent lines provided that there is no blank lines between the term and the description.
+
+== Different Types of Sections
+
+Let's have a look at some source code included in the document:
+
+[source,ruby]
+.app.rb
+----
+require 'sinatra' # <1>
+
+get '/hi' do # <2> <3>
+  "Hello, World!"
+end
+----
+<1> Library import.
+<2> URL mapping.
+<3> Response block.
+
+That is a ruby formatted source code section above, and this is the next paragraph follow here.
+
+The next example is using XML as the language. It is also not using the delimited syntax which means that as soon as a blank line is encountered then the source block formatting will end.
+
+[source,xml]
+<meta name="viewport"
+  content="width=device-width, initial-scale=1.0">
+<meta name="Description"
+  content="An example of XML style markup syntax highlighting.">
+
+Because there is an empty line above this line, then the syntax highlighting _spell_ is broken and the text is rendered as normal paragraph text.
+
+Here is a Java coding example, with source code line numbers:
+
+[source:java:linenums]
+----
+public void setName(String name) {
+    this.name = name;
+}
+
+public String getName() {
+    return this.name;
+}
+----
+
+And what about JavaScript?
+
+[source:js]
+----
+const [a, b] = [...params];
+const f = (x, y) => {
+  const xs = x * x;
+  const ys = y * y;
+  return Math.sqrt(xs + ys);
+}
+
+function baz(c, d) {
+  return c * d;
+}
+----
+
+[NOTE]
+. A Note admonition block
+====
+This is the content within the note.
+
+You can include any numbe of paragraphs and other items within the note block, as you'd expect.
+====
+
+We're out of the note now!
