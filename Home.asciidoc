@@ -11,7 +11,9 @@ I have created markup experiments on this page which show the versatility of pre
 
 === Linking to other pages
 
-This is a link:Subordinate-page[reference] to another page in the wiki.
+This is a link:Subordinate-page[reference] to another page in the wiki. The link to the other wiki page is created using the syntax described in this link:https://help.github.com/articles/adding-links-to-wikis/[github help] document.
+
+The essence of the asciidoc markup is to place the literal word `link` followed by a colon (:), the the _relative URL_ of the page, followed by the text of the link that you want to appear in brackets. The _relative URL_ of the linked page is simply the name of the page with hyphens replacing any whitespace characters.
 
 This is ^super^script. 
 
