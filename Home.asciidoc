@@ -7,6 +7,8 @@ This is a page (and wiki) that is experimenting with the http://asciidoctor.org/
 
 == Experiments to Follow
 
+A number of markup experiments has been created on this page which show the versatility of the presentation that is available.
+
 This is ^super^script. 
 
 Followed by an ruled line.
